@@ -1,16 +1,48 @@
-<h1 align="center">👋 Hi, I'm Arun Sisarran</h1>
-<h3 align="center">Computer Science Student in New York City</h3>
+```cpp
+// arun_sisarran.cpp
+#include <iostream>
+#include <string>
+#include <vector>
 
-- 🧠 Background in Data Science and AI/ML
-- 📚 Studying Computer Science at CUNY Hunter College
-- 💭 Learning Backend Engineering and Data Science 
-- 🎲 Fun fact: My favorite basketball player is LeBron James
+using List = std::vector<std::string>;
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/arun-sisarran" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="arun-sisarran" height="30" width="40" /></a>
-</p>
+struct Engineer {
+    std::string name    = "Arun Sisarran";
+    std::string degree  = "B.A. Computer Science, CUNY Hunter College";
+    std::string status  = "recent graduate";
+    std::string focus   = "inference engineering";
+    std::string website = "https://arunsisarran.vercel.app";
 
+    List experience = {
+        "Research Intern @ Microsoft Research",
+        "Machine Learning Engineer @ XieResearchGroup",
+        "Data Science Fellow @ CUNY Tech Prep",
+        "Software Engineering Intern @ MTA",
+    };
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=arunsisarran&show_icons=true&theme=tokyonight&locale=en" alt="arunsisarran" /></p>
+    List languages = {"Python", "C++", "SQL", "TypeScript", "JavaScript", "Java"};
+    List inference = {"vLLM", "LLM Compressor", "Quantization", "KV Caching",
+                      "Speculative Decoding", "CUDA"};
+    List ml        = {"PyTorch", "Transformers", "TensorFlow", "scikit-learn"};
+    List infra     = {"Docker", "Kubernetes", "Redis", "FastAPI",
+                      "OpenTelemetry", "AWS", "Google Cloud"};
+};
 
+int main() {
+    const Engineer arun;
+    std::cout << "Hi, I'm " << arun.name << ", a " << arun.status
+              << " doing " << arun.focus << "\n"
+              << "See my work: " << arun.website << "\n";
+
+    std::string goat = "LeBron James";  // not up for code review
+    return 0;
+}
+```
+
+```console
+$ g++ -std=c++17 arun_sisarran.cpp -o arun && ./arun
+Hi, I'm Arun Sisarran, a recent graduate doing inference engineering
+See my work: https://arunsisarran.vercel.app
+```
+
+**[arunsisarran.vercel.app](https://arunsisarran.vercel.app/)** · [LinkedIn](https://linkedin.com/in/arun-sisarran)
